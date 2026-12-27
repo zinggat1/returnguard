@@ -2,7 +2,7 @@
 
 client_id = "a95b1cbb661626ca4cb9aa52173e680d"
 name = "returnguard"
-application_url = "https://example.com"
+application_url = "https://returnguard.zinggati.com"
 embedded = true
 
 [access_scopes]
@@ -25,10 +25,9 @@ api_version = "2027-01"
   topics = [ "orders/create" ]
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://returnguard.zinggati.com/api/auth" ]
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true
 
   [[webhooks.subscriptions]]
