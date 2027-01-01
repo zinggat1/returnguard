@@ -86,6 +86,9 @@ const UPDATE_ORDER_NOTE_MUTATION = `#graphql
     }
   }
 `;
+export const loader = () => {
+  return new Response("Method Not Allowed", { status: 405 });
+};
 
 export const action = async ({ request }: ActionFunctionArgs) => {
   console.log("[ReturnGuard] Webhook hit!");
